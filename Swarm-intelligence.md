@@ -1,0 +1,2 @@
+Theories of self-organization ,originally developed in the context of physics to describe the emergence of macroscopic patterns out of processes and interactions defined at microscopic level, can be extented to social insects to show that complex collective behavior may emerge from interactions among individuals that exhibit simple behavior: in theese cases, there is no need to invoke individual complexity to explain complex collective behavior. 
+p6 <<Swarm Intelligence From Natural to Aritificial Systems>> Eric Bonabeau,Marco Dorigo,Guy Theraulaz
